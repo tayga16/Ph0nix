@@ -41,3 +41,7 @@ with native applications for Linux, Windows and Android.
 
 ![The five original K750i Settings tabs](docs/images/VideoCapture_20261116-071627.jpg)
 
+## K750i MIDI on Android
+
+In **Settings → MIDI SoundFont**, choose your own `.sf2` file (up to 128 MiB). The app keeps a private copy and uses it the next time you open a K750i. Use **Restore default MIDI sound** to remove it. A regular APK does not bundle a SoundFont; without one, MIDI uses the built-in synthesizer. When resuming a saved session, a track that was already playing uses the built-in synthesizer until the next track starts.
+
