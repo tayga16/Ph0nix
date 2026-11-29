@@ -28,12 +28,12 @@ index e9198d3..7ad89c8 100644
      default y
 diff --git a/hw/arm/db2020-k800i.c b/hw/arm/db2020-k800i.c
 new file mode 100644
-index 0000000..8728881
+index 0000000..ba1a33b
 --- /dev/null
 +++ b/hw/arm/db2020-k800i.c
 @@ -0,0 +1,103 @@
 +#include "qemu/osdep.h"
-+#include "hw/core/boards.h"
++#include "hw/arm/machines-qom.h"
 +#include "qapi/error.h"
 +#include "qapi/visitor.h"
 +#include "qemu/error-report.h"
@@ -134,7 +134,7 @@ index 0000000..8728881
 +}
 +
 +DEFINE_MACHINE_EXTENDED("db2020-k800i", MACHINE, DB2020K800iMachineState,
-+                        db2020_k800i_class_init, false, NULL)
++                        db2020_k800i_class_init, false, arm_machine_interfaces)
 diff --git a/hw/arm/meson.build b/hw/arm/meson.build
 index 7bf1653..b421d79 100644
 --- a/hw/arm/meson.build

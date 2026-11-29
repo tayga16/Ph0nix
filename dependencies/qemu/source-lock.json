@@ -602,11 +602,11 @@
     },
     {
       "path": "patches/0012-ph0nix-db2020-k800i-trace.patch",
-      "sha256": "6bb9ee7cf84b14f4ccdd41664db3c9d58dede5f12d33f8876cc0f5f25a9b3dd9",
+      "sha256": "91b9e8bf3e1e4ce4f9095e94082e856f93dcb175bf2cc7932c2184a6e3389af0",
       "files": {
         "configs/devices/arm-softmmu/default.mak": "7c1ead02dc58c2942aec3750d6b0c1058888d321aa07e989526176e4a52abc9c",
         "hw/arm/Kconfig": "67a772189a65b3d7cc46e7712dc4f680cb84a9f870cf521968d6bea17d25847c",
-        "hw/arm/db2020-k800i.c": "67877483b028ae7ba092e2e2992b09c8f1b8c5a29519e2446be6969251fa326c",
+        "hw/arm/db2020-k800i.c": "d80b08831e329093112c6c832916710395a3f8aa32b1bc063e57e9bf9780387d",
         "hw/arm/meson.build": "291fca20382b7ec47fbaeea28e89e8a06d9028263b13f317a6bf177a953a6656"
       }
     }
