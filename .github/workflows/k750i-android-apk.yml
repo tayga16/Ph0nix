@@ -108,6 +108,7 @@ jobs:
             find build/provenance/qemu -type f -name build.log -exec tail -n 60 {} \; || true
             exit 1
           fi
+          python3 frontends/android/build-support/check_k800i_trace.py "$PWD/qemu/build/qemu-system-arm"
           python3 -m db2010.development.firmware init k750i --prefix --input-root "$work"
           firmware="$work/fw/k750i/images/R1DB001/cid49/sony-ericsson"
           export PH0NIX_TEST_ANDROID_OFFLINE=1

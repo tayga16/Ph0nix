@@ -287,6 +287,9 @@ class MainActivity : AppCompatActivity() {
             }
             content.addView(infoText(getString(R.string.roadmap_manufacturer, name, statusLabel), true))
             content.addView(infoText(detail))
+            if (name == "Sony Ericsson" && status == "Experimental") {
+                content.addView(infoText(getString(R.string.roadmap_k800i)))
+            }
         }
     }
 

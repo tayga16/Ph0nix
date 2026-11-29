@@ -109,6 +109,7 @@
     <string name="roadmap_planned">Planned</string>
     <string name="roadmap_manufacturer">%1$s · %2$s</string>
     <string name="roadmap_k750i">K750i R1DB001 CID49: original startup, standby and Settings with declared compatibility inputs.</string>
+    <string name="roadmap_k800i">K800i (DB2020): early boot tracing only. Firmware import and Memory Stick Micro (M2) are not available.</string>
     <string name="roadmap_no_profile">No supported firmware profile yet.</string>
     <string name="k750_selection_hint">Select K750 R1DB001 CID49 MAIN .mbn and matching FS .fbn.</string>
     <string name="k750_support">R1DB001 CID49 native QEMU startup and Settings; compatibility inputs and synthetic services</string>

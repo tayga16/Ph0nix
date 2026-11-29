@@ -109,6 +109,7 @@
     <string name="roadmap_planned">В планах</string>
     <string name="roadmap_manufacturer">%1$s · %2$s</string>
     <string name="roadmap_k750i">K750i R1DB001 CID49: оригинальная загрузка, режим ожидания и настройки с данными для совместимости.</string>
+    <string name="roadmap_k800i">K800i (DB2020): только трассировка ранней загрузки. Импорт прошивки и карта Memory Stick Micro (M2) пока не поддерживаются.</string>
     <string name="roadmap_no_profile">Поддерживаемых прошивок пока нет.</string>
     <string name="k750_selection_hint">Выберите файл MAIN (.mbn) от K750 R1DB001 CID49 и соответствующий файл FS (.fbn).</string>
     <string name="k750_support">R1DB001 CID49: загрузка и работа меню настроек в QEMU; данные для совместимости и имитация служб телефона.</string>
