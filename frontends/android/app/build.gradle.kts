@@ -25,8 +25,8 @@ android {
         applicationId = "org.featurephone.emulator"
         minSdk = 24
         targetSdk = 35
-        versionCode = 13
-        versionName = "1.0.4"
+        versionCode = 14
+        versionName = "2.0.1"
         ndk {
             abiFilters += listOf("arm64-v8a")
         }
