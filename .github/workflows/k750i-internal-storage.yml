@@ -9,9 +9,11 @@ concurrency:
 jobs:
   cold-boot:
     if: >-
-      github.repository == 'j92580498-max/Ph0nix' &&
-      github.ref == 'refs/heads/main'
-    runs-on: [self-hosted, Linux, X64, ph0nix-owner]
+      github.repository == 'tayga16/Ph0nix' &&
+      github.ref == 'refs/heads/main' &&
+      github.actor_id == '124491388' &&
+      github.triggering_actor == 'tayga16'
+    runs-on: [self-hosted, Linux, X64, ph0nix-ct100]
     timeout-minutes: 60
     env:
       PYTHONPATH: src

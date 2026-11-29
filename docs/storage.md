@@ -12,9 +12,9 @@ With resume enabled, the VM checkpoint is kept separately. Its metadata refers t
 
 On a runner with a built DB2010 engine and a disposable copied firmware workspace, `cargo run --locked -p db2010-host --example phone-files-resume -- ENGINE COPIED_STATE CHECKPOINT cold-boot` checks export, import, rejection of corruption and byte-for-byte readback after a cold boot. Omitting `cold-boot` runs the VM-resume regression. `--fresh NEW_DATA_DIR MAIN FS` creates two phones from the same MAIN/FS paths, verifies separate memory files, and checks that only an explicit import changes the second phone.
 
-Run **K750i cold boot and Android APK** manually from `main` in the original
-`j92580498-max/Ph0nix` repository. It uses the owner's Linux x64 self-hosted
-runner labeled `ph0nix-owner`. The workflow sets up stable Rust for the runner
+Run **K750i cold boot and Android APK** manually from `main` in `tayga16/Ph0nix`
+as the fork owner. It uses the CT100 Linux x64 self-hosted runner labeled
+`ph0nix-ct100`. The workflow sets up stable Rust for the runner
 user. The runner needs Python 3 with `venv` and these build packages (Debian/Ubuntu
 names): `build-essential`, `cmake`, `ninja-build`,
 `pkg-config`, `python3-venv`, `clang`, `libclang-dev`, `libglib2.0-dev`,

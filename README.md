@@ -45,4 +45,7 @@ with native applications for Linux, Windows and Android.
 
 In **Settings → MIDI SoundFont**, choose your own `.sf2` file (up to 128 MiB). The app keeps a private copy and uses it the next time you open a K750i. Use **Restore default MIDI sound** to remove it. A regular APK does not bundle a SoundFont; without one, MIDI uses the built-in synthesizer. When resuming a saved session, a track that was already playing uses the built-in synthesizer until the next track starts.
 
+## K750i Android build
+
+In `tayga16/Ph0nix`, run **K750i cold boot and Android APK** on `main` from the Actions tab as the fork owner. CT100 runs the storage regression tests and uploads the verified ARM64 APK as `ph0nix-k750i-arm64`. The APK uses the existing upgrade signing key and standard application ID. The workflow does not publish a release.
 
