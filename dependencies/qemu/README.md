@@ -33,5 +33,5 @@ qemu/build/qemu-system-arm -machine db2020-k800i -nodefaults -display none \
 Unmapped accesses are logged and return a bus decode error. There is no Boot
 ROM, firmware container loader, display, flash or M2 controller yet. The
 Android roadmap lists the profile but does not offer firmware import for it.
-The Android APK workflow exercises the trace with a synthetic probe before
-running the existing K750i firmware check.
+The Android APK workflow exercises the trace with a synthetic probe. The
+`test/k750i-android-apk` branch skips the K750i storage tests in this workflow.
